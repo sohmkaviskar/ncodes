@@ -2,7 +2,7 @@
 
 Ncodes is a local-first, dark-themed workspace that combines rich-text/Markdown note-taking with per-note code snippet management and Markdown import/export utilities. It runs as a browser-based React application and is also packaged as a cross-platform Electron desktop application (titled **Notes** in the desktop wrapper).
 
-![Ncodes Workspace](Screenshots/Notes%20and%20Code%20Workspace%20-.png)
+![Ncodes Workspace](Screenshots/ncodes-workspace.jpg)
 
 ## Problem It Solves
 
