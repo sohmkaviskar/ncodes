@@ -1,0 +1,10 @@
+{
+  "description": "Create and organize notes, code snippets, wireframes, and design assets, with Markdown import and export and a toggleable code view.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

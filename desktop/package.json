@@ -1,0 +1,49 @@
+{
+  "name": "notes-desktop",
+  "productName": "Notes",
+  "version": "1.0.0",
+  "description": "Notes, code snippets and tools",
+  "main": "main.cjs",
+  "author": "Notes",
+  "scripts": {
+    "web": "node build-web.cjs",
+    "start": "npm run web && electron .",
+    "dist": "npm run web && electron-builder --win portable nsis",
+    "dist:mac": "npm run web && electron-builder --mac",
+    "dist:linux": "npm run web && electron-builder --linux AppImage"
+  },
+  "devDependencies": {
+    "electron": "^33.0.0",
+    "electron-builder": "^25.0.0",
+    "png-to-ico": "^3.0.2"
+  },
+  "build": {
+    "appId": "com.notes.desktop",
+    "productName": "Notes",
+    "files": [
+      "main.cjs",
+      "app/**/*"
+    ],
+    "directories": {
+      "output": "release",
+      "buildResources": "build-resources"
+    },
+    "win": {
+      "target": [
+        "portable",
+        "nsis"
+      ],
+      "icon": "build-resources/icon.ico",
+      "signAndEditExecutable": false,
+      "verifyUpdateCodeSignature": false
+    },
+    "portable": {
+      "artifactName": "Notes.exe"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "artifactName": "Notes-Setup.exe"
+    }
+  }
+}
